@@ -1,0 +1,28 @@
+.footer {
+    background-color: #343a40; /* Cor de fundo do footer */
+    color: #fff; /* Cor do texto */
+    padding: 2rem 0; /* Espaçamento interno */
+    margin-top: 3rem; /* Espaçamento superior opcional */
+}
+.footer .container {
+    max-width: 100%; /* Garante que o container use a largura total disponível */
+    padding: 0 1.5rem; /* Adiciona margem horizontal correspondente a mx-5 */
+}
+.footer h5 {
+    margin-bottom: 1rem;
+}
+.footer a {
+    color: #adb5bd; /* Cor dos links */
+    text-decoration: none; /* Remove o sublinhado */
+}
+.footer a:hover {
+    color: #fff; /* Cor dos links ao passar o mouse */
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+.footer .social-icons a {
+    margin-right: 1rem;
+    color: #adb5bd;
+}
+.footer .social-icons a:hover {
+    color: #fff;
+}
