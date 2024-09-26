@@ -71,7 +71,6 @@ if (Footer) {
                     <h5>Contato</h5>
                     <p><b>Telefone:</b> (41) 1234-5678</p>
                     <p><a href="mailto:contato@institutomontesinai.org.br"><b>Email:</b> contato@institutomontesinai.org.br</a></p>
-                    
                 </div>
 
                 <div class="col-md-4">
