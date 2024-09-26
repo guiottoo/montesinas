@@ -4,3 +4,16 @@
         max-width: 100%;
     }
 }
+
+
+@media (max-width: 768px) {
+    .sections, .sections2 {
+        max-width: 100%; 
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .carousel-control-prev, .carousel-control-next {
+        display: none !important;
+    }
+}
