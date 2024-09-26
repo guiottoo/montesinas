@@ -5,7 +5,7 @@ if (Navbar) {
     Navbar.innerHTML = `
     <nav class="navbar navbar-expand-lg">
         <div class="container-fluid mx-5">
-            <a class="navbar-brand " href="#">
+            <a class="navbar-brand " href="../index.html">
                 <img src="../assets/logo.png" alt="logo instituto monte sinai">
             </a>
 
@@ -21,28 +21,28 @@ if (Navbar) {
                     RPPN / Instituto
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="pages/documentos.html" target="_blank">Documentos</a></li>
+                        <li><a class="dropdown-item" href="documentos.html" target="_blank">Documentos</a></li>
                     </ul>
                 </li>
 
-                <li class="nav-item">
-                    <a class="nav-link " href="#">Notícias</a>
+                                <li class="nav-item">
+                    <a class="nav-link " href="noticias.html" target="_blank">Notícias</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link " href="#">Pesquisas e Projetos</a>
+                    <a class="nav-link " href="pesquisas-e-projetos.html" target="_blank">Pesquisas e Projetos</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link " href="#">Conceitos e Legislação</a>
+                    <a class="nav-link " href="conceitos-e-legislação.html" target="_blank">Conceitos e Legislação</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link " href="#">Transparência</a>
+                    <a class="nav-link " href="transparência.html" target="_blank">Transparência</a>
                 </li>
 
                 <li class="nav-item">
-                    <a class="nav-link t" href="#">Agenda</a>
+                    <a class="nav-link t" href="agenda.html" target="_blank">Agenda</a>
                 </li>
 
             </ul>
