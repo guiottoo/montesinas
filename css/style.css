@@ -23,7 +23,7 @@
 }
 
 
-.section1 {
+.section1, .sections3 {
     margin-top: 20px; /* Margem superior opcional para separar os containers */
 }
 .container-custom {
@@ -31,14 +31,14 @@
     align-items: center;
 
 }
-.sections, .sections2 {
+.sections, .sections2, .sections3 {
     border: 1px solid rgb(104, 176, 77);
     border-radius: 10px;
     transition: ease-in-out 0.5s;
     cursor: pointer;
 }
 
-.sections:hover, .sections2:hover {
+.sections:hover, .sections2:hover, .sections3:hover {
     transform: scale(0.9);
 }
 
