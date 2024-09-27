@@ -22,10 +22,11 @@ if (Navbar) {
                     </a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="documentos.html" target="_blank">Documentos</a></li>
+                        <li><a class="dropdown-item" href="instituto.html" target="_blank">Instituto</a></li>
                     </ul>
                 </li>
 
-                                <li class="nav-item">
+                <li class="nav-item">
                     <a class="nav-link " href="noticias.html" target="_blank">Notícias</a>
                 </li>
 
@@ -82,6 +83,7 @@ if (Footer) {
                     </div>
                 </div>
             </div>
+            <p class="text-center">2024 por Instituto Monte Sinai. Desenvolvido por <a href="https://www.instagram.com/agenciastroweb/?next=%2F" target="_blank">Agência Astro</a></p>
         </div>
     </footer>`
 }
