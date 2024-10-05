@@ -1,6 +1,6 @@
 
 .navbar-brand img {
-    width: 50%;
+    width: 70%;
 }
 
 .bg-image {
@@ -187,4 +187,8 @@ background-color: rgb(0, 0, 0);
 
 .fa-arrow-left, .fa-arrow-right {
     color: black !important;
+}
+
+.nossa-historia {
+    background-color: rgb(104, 176, 77);
 }

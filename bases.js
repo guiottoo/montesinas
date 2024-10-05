@@ -3,9 +3,9 @@ var Footer = document.getElementById("footer")
 
 if (Navbar) {
     Navbar.innerHTML = `
-    <nav class="navbar navbar-expand-lg">
+<nav class="navbar navbar-expand-lg">
         <div class="container-fluid mx-5">
-            <a class="navbar-brand " href="../index.html">
+            <a class="navbar-brand " href="../index.html" target="_blank">
                 <img src="../assets/logo.png" alt="logo instituto monte sinai">
             </a>
 
@@ -15,7 +15,6 @@ if (Navbar) {
 
         <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
             <ul class="navbar-nav">
-
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                     RPPN / Instituto
@@ -23,29 +22,13 @@ if (Navbar) {
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="documentos.html" target="_blank">Documentos</a></li>
                         <li><a class="dropdown-item" href="instituto.html" target="_blank">Instituto</a></li>
+                        <li><a class="dropdown-item " href="noticias.html" target="_blank">Notícias</a></li>
+                        <li><a class="dropdown-item " href="pesquisas-e-projetos.html" target="_blank">Pesquisas e Projetos</a></li>
+                        <li><a class="dropdown-item " href="conceitos-e-legislação.html" target="_blank">Conceitos e Legislação</a></li>
+                        <li><a class="dropdown-item " href="transparência.html" target="_blank">Transparência</a></li>
+                        <li><a class="dropdown-item" href="agenda.html" target="_blank">Agenda</a></li>
                     </ul>
                 </li>
-
-                <li class="nav-item">
-                    <a class="nav-link " href="noticias.html" target="_blank">Notícias</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link " href="pesquisas-e-projetos.html" target="_blank">Pesquisas e Projetos</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link " href="conceitos-e-legislação.html" target="_blank">Conceitos e Legislação</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link " href="transparência.html" target="_blank">Transparência</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link t" href="agenda.html" target="_blank">Agenda</a>
-                </li>
-
             </ul>
         </div>
     </div>
