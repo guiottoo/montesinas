@@ -196,3 +196,16 @@ background-color: rgb(0, 0, 0);
 .slides-text {
     color: black;
 }
+
+.transp-botoes {
+    background-color: lightgray;
+    color: black;
+    height: 100px;
+    border-radius: 0%;
+    border: 0cap;
+}
+
+.transp-botoes:hover{
+    background-color: darkgray;
+    color: black;
+}
