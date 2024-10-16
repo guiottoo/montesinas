@@ -5,7 +5,6 @@
     }
 }
 
-
 @media (max-width: 768px) {
     .sections, .sections2 {
         max-width: 100%; 
@@ -13,7 +12,7 @@
         margin-right: 0;
     }
 
-    .carousel-control-prev, .carousel-control-next {
-        display: none !important;
+    .area-de-amortizacao-video {
+        width: 95% !important;
     }
 }
