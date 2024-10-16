@@ -42,10 +42,6 @@
     transform: scale(0.9);
 }
 
-.container-custom img {
-    max-width: 100%;
-    height: auto;
-}
 .text-content {
     padding: 20px;
     border-radius: 5px;
@@ -196,3 +192,34 @@ background-color: rgb(0, 0, 0);
 .slides-text {
     color: black;
 }
+
+<<<<<<< HEAD
+.slide-card {
+    transition: ease-in-out 0.5s;
+}
+
+
+
+.slide-card:hover {
+    transform: scale(0.9);
+    border-radius: 15px;
+}
+
+.area-de-amortizacao-video {
+    width: 70% !important;
+}
+
+=======
+.transp-botoes {
+    background-color: lightgray;
+    color: black;
+    height: 100px;
+    border-radius: 0%;
+    border: 0cap;
+}
+
+.transp-botoes:hover{
+    background-color: darkgray;
+    color: black;
+}
+>>>>>>> 0594a332804297ec3ffc043b47442744b25c8c07
