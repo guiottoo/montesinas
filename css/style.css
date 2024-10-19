@@ -22,6 +22,9 @@
     width: 100%;
 }
 
+.sombreado {
+    text-shadow: 2px 2px 4px rgba(0,0,0, 0.25);
+}
 
 .section1, .sections3 {
     margin-top: 20px; /* Margem superior opcional para separar os containers */
