@@ -6,7 +6,7 @@ if (Navbar) {
 <nav class="navbar navbar-expand-lg">
         <div class="container-fluid mx-5">
             <a class="navbar-brand " href="../index.html">
-                <img src="../assets/logo.png" alt="logo instituto monte sinai">
+                <img class="logo" src="../assets/logo.png" alt="logo instituto monte sinai">
             </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
@@ -20,13 +20,12 @@ if (Navbar) {
                     RPPN / Instituto
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="documentos.html" target="_blank">Documentos</a></li>
-                        <li><a class="dropdown-item" href="instituto.html" target="_blank">Instituto</a></li>
-                        <li><a class="dropdown-item " href="noticias.html" target="_blank">Notícias</a></li>
-                        <li><a class="dropdown-item " href="pesquisas-e-projetos.html" target="_blank">Pesquisas e Projetos</a></li>
-                        <li><a class="dropdown-item " href="conceitos-e-legislação.html" target="_blank">Conceitos e Legislação</a></li>
-                        <li><a class="dropdown-item " href="transparência.html" target="_blank">Transparência</a></li>
-                        <li><a class="dropdown-item" href="agenda.html" target="_blank">Agenda</a></li>
+                        <li><a class="dropdown-item" href="documentos.html">Documentos</a></li>
+                        <li><a class="dropdown-item" href="instituto.html">Instituto</a></li>
+                        <li><a class="dropdown-item " href="noticias.html">Notícias</a></li>
+                        <li><a class="dropdown-item " href="conceitos-e-legislação.html">Conceitos e Legislação</a></li>
+                        <li><a class="dropdown-item " href="transparência.html">Transparência</a></li>
+                        <li><a class="dropdown-item" href="agenda.html">Agenda</a></li>
                     </ul>
                 </li>
             </ul>
@@ -44,7 +43,7 @@ if (Footer) {
                 <div class="col-md-4">
                     <h5>Instituto Monte Sinai</h5>
                     <ul>
-                        <li>Rodovia do Café - BR 376 - Km 302</li>
+                        <li>Rodovia do Café - BR 376 - Km 301.5</li>
                         <li>Serra do Cadeado - Mauá da Serra - PR</li>
                         <li>CEP 86.828-000</li>
                         <li>Coordenadas: UTM 22K 484673.47mE 7352852.64mS</li>

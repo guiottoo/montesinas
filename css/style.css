@@ -26,6 +26,17 @@
     text-shadow: 2px 2px 4px rgba(0,0,0, 0.25);
 }
 
+.logo {
+    transition: transform 0.3s ease, margin-bottom 0.3s ease; /* Adiciona transições suaves */
+    margin-bottom: 0; /* Margem inicial */
+    transform-origin: top; /* Define a origem da transformação na parte superior */
+}
+
+.logo:hover {
+    transform: scale(1.2); /* Aumenta a imagem para 120% do tamanho original */
+    margin-bottom: 20px; /* Adiciona margem inferior quando em hover */
+}
+
 .section1, .sections3 {
     margin-top: 20px; /* Margem superior opcional para separar os containers */
 }
