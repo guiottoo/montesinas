@@ -5,7 +5,7 @@ if (Navbar) {
     Navbar.innerHTML = `
 <nav class="navbar navbar-expand-lg">
         <div class="container-fluid mx-5">
-            <a class="navbar-brand " href="../index.html" target="_blank">
+            <a class="navbar-brand " href="../index.html">
                 <img src="../assets/logo.png" alt="logo instituto monte sinai">
             </a>
 
