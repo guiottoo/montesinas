@@ -65,7 +65,7 @@ if (Footer) {
                     </div>
                 </div>
             </div>
-            <p class="text-center">2024 por Instituto Monte Sinai. Desenvolvido por <a href="https://www.instagram.com/agenciastroweb/?next=%2F" target="_blank">Agência Astro</a></p>
+            <p class="text-center">2024 por Instituto Monte Sinai. Desenvolvido por <a href="https://agenciastro.com.br" target="_blank">Agência Astro</a></p>
         </div>
     </footer>`
 }
