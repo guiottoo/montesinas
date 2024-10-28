@@ -215,8 +215,7 @@ background-color: rgb(0, 0, 0);
     color: black;
 }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 .slide-card {
     transition: ease-in-out 0.5s;
 }
@@ -232,9 +231,6 @@ background-color: rgb(0, 0, 0);
     width: 70% !important;
 }
 
-=======
-=======
->>>>>>> 0594a332804297ec3ffc043b47442744b25c8c07
 .transp-botoes {
     background-color: lightgray;
     color: black;
@@ -246,9 +242,4 @@ background-color: rgb(0, 0, 0);
 .transp-botoes:hover{
     background-color: darkgray;
     color: black;
-<<<<<<< HEAD
 }
->>>>>>> 0594a332804297ec3ffc043b47442744b25c8c07
-=======
-}
->>>>>>> 0594a332804297ec3ffc043b47442744b25c8c07

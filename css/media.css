@@ -15,4 +15,8 @@
     .area-de-amortizacao-video {
         width: 95% !important;
     }
+
+    .card-fixed-height {
+        height: 300px !important;
+    }
 }
