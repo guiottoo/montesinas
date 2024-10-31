@@ -10,11 +10,17 @@
     <style>
         .card {
             border: 1px solid rgb(104, 176, 77);
+            box-shadow: none;
+        }
+
+        .card:hover {
+            transform: scale(0.9);
+            box-shadow: none;
         }
 
         .card-fixed-height {
-        height: 250px; 
-        overflow: hidden; 
+            height: 250px; 
+            overflow: hidden; 
         }
     </style>
 </head>
@@ -23,7 +29,23 @@
     <div class="container-fluid bg-image d-flex align-items-center justify-content-center">
         <div class="text-center mx-5 bg-pages-text rounded-bottom">
             <h1>Conceitos e Legislação</h1>
-            <a href="#" class="btn btn-primary oq-fazemos mt-2">Conheça a legislação</a>
+            <a href="#" class="btn btn-primary oq-fazemos mt-2" data-bs-toggle="modal" data-bs-target="#legislationModal">Conheça a legislação</a>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="legislationModal" tabindex="-1" aria-labelledby="legislationModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="legislationModalLabel">Legislação</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Aqui você pode incluir o conteúdo da página ou um iframe -->
+                    <iframe src="legislação.html" width="100%" height="400px" frameborder="0"></iframe>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -55,7 +77,7 @@
                         RESERVA PARTICULAR DO PATRIMÔNIO NATURAL (RPPN)
                     </h5>
                     <p class="card-text">Reserva Particular do Patrimônio Natural (RPPN) é uma categoria de unidade de conservação (UC) de proteção integral e de domínio privado, gravada com perpetuidade na matrícula do imóvel, com o objetivo de conservar a diversidade biológica...</p>
-                    <p class="doc-list"><a href="pages/instituto.html" target="_blank">Saiba mais</a></p>
+                    <p class="doc-list"><a href="rppn.html" target="_blank">Saiba mais</a></p>
                 </div>
             </div>
             <div class="col-md-6 mb-4">
@@ -64,7 +86,7 @@
                         ICMS ECOLÓGICO
                     </h5>
                     <p class="card-text">O ICMS (Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte lnterestadual e lntermunicipal e de Comunicação) é um imposto previsto na Constituição Federal que, arrecadado pelos estados e pelo Distrito Federal, tem 25% do total da arrecadação repassados aos municípios.</p>
-                    <p class="doc-list"><a href="pages/instituto.html" target="_blank">Saiba mais</a></p>
+                    <p class="doc-list"><a href="icms-ecologico.html" target="_blank">Saiba mais</a></p>
                 </div>
             </div>
         </div>
@@ -76,14 +98,14 @@
                         PSA – PAGAMENTO POR SERVIÇO AMBIENTAL
                     </h5>
                     <p class="card-text">O Pagamento por Serviços Ambientais (PSA) é um instrumento econômico que, seguindo o princípio “protetor-recebedor”, recompensa e incentiva aqueles que provêm serviços ambientais, melhorando a rentabilidade das atividades de proteção e uso sustentável de recursos naturais.</p>
-                    <p class="doc-list"><a href="pages/instituto.html" target="_blank">Saiba mais</a></p>
+                    <p class="doc-list"><a href="psa.html" target="_blank">Saiba mais</a></p>
                 </div>
             </div>
             <div class="col-md-6 mb-4">
                 <div class="card p-3 card-fixed-height">
                     <h5 class="card-title">OSCIP – ORGANIZAÇÃO DE SOCIEDADE CIVIL DE INTERESSE PÚBLICO</h5>
-                    <p class="card-text">Organização da Sociedade Civil de Interesse Público ou OSCIP é um título fornecido pelo Ministério da Justiça do Brasil, cuja finalidade é facilitar o aparecimento de parcerias e convênios com todos os níveis de governo e órgãos públicos (federal, estadual e municipal).</p>
-                    <p class="doc-list"><a href="pages/instituto.html" target="_blank">Saiba mais</a></p>
+                    <p class="card-text">Organização da Sociedade Civil de Interesse Público ou OSCIP é um título fornecido pelo <a href="https://pt.wikipedia.org/wiki/Ministério_da_Justiça_e_Segurança_Pública_(Brasil)" target="_blank">Ministério da Justiça do Brasil</a>, cuja finalidade é facilitar o aparecimento de parcerias e convênios com todos os níveis de governo e órgãos públicos (federal, estadual e municipal).</p>
+                    <p class="doc-list"><a href="oscip.html" target="_blank">Saiba mais</a></p>
                 </div>
             </div>
         </div>

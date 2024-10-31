@@ -1,12 +1,12 @@
 .footer {
-    background-color: #343a40; /* Cor de fundo do footer */
+    background-color: #090a0a; /* Cor de fundo do footer */
     color: #fff; /* Cor do texto */
-    padding: 2rem 0; /* Espaçamento interno */
+    padding: 1rem 0; /* Espaçamento interno */
     margin-top: 3rem; /* Espaçamento superior opcional */
 }
 .footer .container {
     max-width: 100%; /* Garante que o container use a largura total disponível */
-    padding: 0 1.5rem; /* Adiciona margem horizontal correspondente a mx-5 */
+    padding: 0 1rem; /* Adiciona margem horizontal correspondente a mx-5 */
 }
 .footer h5 {
     margin-bottom: 1rem;

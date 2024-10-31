@@ -42,3 +42,4 @@ fetch('/json/projetos.json')
         }
     })
     .catch(error => console.error('Erro ao carregar os dados:', error));
+    
