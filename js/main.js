@@ -16,13 +16,13 @@ fetch('/json/projetos.json')
 
             for (let j = 0; j < itemsPerSlide; j++) {
                 const index = i * itemsPerSlide + j;
-                let projeto = projetos[index] || { id: 0, nome: "0", imagem: "/assets/slides_home/noimg.png" };
+                let projeto = projetos[index] || { id: 0, nome: "0", imagem: "/assets/slides_home/noimg.png", pagina: "/pages/default.html" };
 
                 const colDiv = document.createElement('div');
                 colDiv.className = 'col-6 col-md-4 col-lg-2 p-2 slide-card';
 
                 colDiv.innerHTML = `
-                    <a href="#" class="slides-text" data-bs-toggle="modal" data-bs-target="#projectModal" data-projeto="${projeto.nome}">
+                    <a href="#" class="slides-text" data-bs-toggle="modal" data-bs-target="#projectModal" data-projeto="${projeto.nome}" data-pagina="${projeto.pagina}">
                         <img src="${projeto.imagem}" class="d-block w-100 rounded-bottom" alt="${projeto.nome}">
                         <p class="text-primary fw-bold text-center m-2">${projeto.nome}</p>
                     </a>
@@ -30,8 +30,10 @@ fetch('/json/projetos.json')
 
                 // Adiciona o evento de clique para abrir o modal
                 colDiv.querySelector('.slides-text').addEventListener('click', function () {
-                    const modalText = document.getElementById('modalText');
-                    modalText.textContent = `Detalhes do projeto: ${projeto.nome}`;
+                    const modalTitle = document.getElementById('projectModalLabel');
+                    const modalIframe = document.getElementById('modalIframe');
+                    modalTitle.textContent = `Detalhes do projeto: ${projeto.nome}`;
+                    modalIframe.src = projeto.pagina;
                 });
 
                 rowDiv.appendChild(colDiv);
@@ -42,4 +44,3 @@ fetch('/json/projetos.json')
         }
     })
     .catch(error => console.error('Erro ao carregar os dados:', error));
-    

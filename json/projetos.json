@@ -1,12 +1,52 @@
 {
     "projetos": [
-        { "id": 1, "nome": "Mastofauna", "imagem": "/assets/slides_home/mastofauna.png" },
-        { "id": 2, "nome": "Avefauna", "imagem": "/assets/slides_home/1.png" },
-        { "id": 3, "nome": "Educação Ambiental", "imagem": "/assets/slides_home/educação-ambiental.png" },
-        { "id": 4, "nome": "Arborização Urbana", "imagem": "/assets/slides_home/arborização-urbana.png" },
-        { "id": 5, "nome": "Nascentes", "imagem": "/assets/slides_home/nascentes.png" },
-        { "id": 6, "nome": "Taxidermia", "imagem": "/assets/slides_home/taxidermia.png" },
-        { "id": 7, "nome": "Área de Amortização", "imagem": "/assets/slides_home/amortizacao.png" },
-        { "id": 0, "nome": "0", "imagem": "/assets/slides_home/noimg.png" }
+        { 
+            "id": 1,
+            "nome": "Mastofauna",
+            "imagem": "/assets/slides_home/mastofauna.png",
+            "pagina": "/pages/Pep/mastofauna.html"
+        },
+        { 
+            "id": 2,
+            "nome": "Avefauna",
+            "imagem": "/assets/slides_home/1.png",
+            "pagina": "/pages/avefauna.html" 
+        },
+        { 
+            "id": 3, 
+            "nome": "Educação Ambiental", 
+            "imagem": "/assets/slides_home/educação-ambiental.png", 
+            "pagina": "/pages/educacao-ambiental.html" 
+        },
+        { 
+            "id": 4, 
+            "nome": "Arborização Urbana", 
+            "imagem": "/assets/slides_home/arborização-urbana.png", 
+            "pagina": "/pages/arborizacao-urbana.html" 
+        },
+        { 
+            "id": 5,
+            "nome": "Nascentes", 
+            "imagem": "/assets/slides_home/nascentes.png", 
+            "pagina": "/pages/nascentes.html" 
+        },
+        { 
+            "id": 6, 
+            "nome": "Taxidermia", 
+            "imagem": "/assets/slides_home/taxidermia.png", 
+            "pagina": "/pages/taxidermia.html" 
+        },
+        { 
+            "id": 7, 
+            "nome": "Área de Amortização", 
+            "imagem": "/assets/slides_home/amortizacao.png", 
+            "pagina": "/pages/amortizacao.html" 
+        },
+        { 
+            "id": 0,
+            "nome": "0",
+            "imagem": "/assets/slides_home/noimg.png",
+            "pagina": "/pages/default.html" 
+        }
     ]
 }
