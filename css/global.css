@@ -17,3 +17,16 @@ ul li {
 a {
     text-decoration: none;
 }
+
+hr {
+    color: rgb(104, 176, 77);
+}
+
+.bg-image {
+    background-image: url('../assets/rppn6.JPG'); /* Substitua pelo URL da sua imagem */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 35vh; /* Ajuste o tamanho conforme necessário */
+    color: white;
+}
