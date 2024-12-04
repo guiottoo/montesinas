@@ -6,6 +6,7 @@
     padding: 0;
 }
 
+
 body {
     overflow-x: hidden;
 }
@@ -21,6 +22,8 @@ a {
 hr {
     color: rgb(104, 176, 77);
 }
+
+
 
 .bg-image {
     background-image: url('../assets/rppn6.JPG'); /* Substitua pelo URL da sua imagem */
