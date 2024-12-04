@@ -1,7 +1,7 @@
 fetch('/json/projetos.json')
     .then(response => response.json())
     .then(data => {
-        const projetos = data.projetos.filter(projeto => projeto.id !== 0).sort((a, b) => a.id - b.id);
+        const projetos = data.projetos.filter(projeto => projeto.id > 0).sort((a, b) => a.id - b.id);
         const itemsPerSlide = 6;
         const totalSlides = Math.ceil(projetos.length / itemsPerSlide);
         const carouselItemsContainer = document.getElementById('carouselItems');

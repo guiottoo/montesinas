@@ -7,16 +7,16 @@
             "pagina": "/pages/Pep/mastofauna.html"
         },
         { 
-            "id": 2,
+            "id": 0,
             "nome": "Avefauna",
             "imagem": "/assets/slides_home/1.png",
-            "pagina": "/pages/avefauna.html" 
+            "pagina": "/pages/Pep/avefauna.html" 
         },
         { 
             "id": 3, 
             "nome": "Educação Ambiental", 
             "imagem": "/assets/slides_home/educação-ambiental.png", 
-            "pagina": "/pages/educacao-ambiental.html" 
+            "pagina": "/pages/Pep/educacao-ambiental.html" 
         },
         { 
             "id": 4, 
