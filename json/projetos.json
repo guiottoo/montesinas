@@ -47,6 +47,12 @@
             "nome": "Gestão do Instituto",
             "imagem": "/assets/pages/equipe.png",
             "pagina": "/pages/gestão.html" 
+        },
+        { 
+            "id": 9,
+            "nome": "Nossa história",
+            "imagem": "/assets/slides_home/casal.png",
+            "pagina": "/pages/história.html" 
         }
     ]
 }
