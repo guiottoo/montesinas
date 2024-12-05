@@ -243,6 +243,11 @@ background-color: rgb(0, 0, 0);
     background-color: rgba(83, 167, 53, 0.151);
 }
 
+.bg-marrom {
+    background-color: #3C3C2D;
+    color: white;
+}
+
 .pergunta {
     border-radius: 8px;
     border-bottom: 3px solid #24350b;
