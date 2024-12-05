@@ -43,10 +43,10 @@
             "pagina": "/pages/amortizacao.html" 
         },
         { 
-            "id": 0,
-            "nome": "0",
-            "imagem": "/assets/slides_home/noimg.png",
-            "pagina": "/pages/default.html" 
+            "id": 8,
+            "nome": "Gestão do Instituto",
+            "imagem": "/assets/pages/equipe.png",
+            "pagina": "/pages/gestão.html" 
         }
     ]
 }
