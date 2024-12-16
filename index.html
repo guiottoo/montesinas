@@ -51,9 +51,29 @@
             preservando o futuro.
             </h1>
             <br>
-            <a href="#" class="btn btn-primary oq-fazemos">O que fazemos</a>
+            <a href="#" class="btn btn-primary oq-fazemos" data-bs-toggle="modal" data-bs-target="#missaoModal">Nossa missão</a>
         </div>
     </div>
+    
+    <!-- Modal -->
+    <div class="modal fade" id="missaoModal" tabindex="-1" aria-labelledby="missaoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="missaoModalLabel">Nossa Missão</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Na RPPN Monte Sinai, nossa missão é preservar a biodiversidade e os ecossistemas da região, garantindo a conservação das espécies nativas e contribuindo para o equilíbrio ambiental. Trabalhamos para promover a educação ambiental e sensibilizar a sociedade sobre a importância da preservação das florestas e do meio ambiente para as gerações futuras.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
 
     <!-- Carrossel tela inicial -->
     <div id="carouselExample" class="carousel slide mt-5 mb-5" data-bs-ride="carousel">
