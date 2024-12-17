@@ -39,14 +39,14 @@
         { 
             "id": 7, 
             "nome": "Ecoturismo", 
-            "imagem": "/assets/slides_home/ecoturismo.png", 
+            "imagem": "/assets/slides_home/ecoturismo.avif", 
             "pagina": "/pages/PeP/ecoturismo.html" 
         },
         { 
             "id": 8,
             "nome": "Gestão do Instituto",
             "imagem": "/assets/pages/equipe.png",
-            "pagina": "/pages/Pep/gestão.html" 
+            "pagina": "/pages/gestão.html" 
         },
         { 
             "id": 9,
@@ -58,7 +58,7 @@
             "id": 10, 
             "nome": "Área de Amortização", 
             "imagem": "/assets/slides_home/amortizacao.png", 
-            "pagina": "/pages/amortizacao.html" 
+            "pagina": "/pages/area-de-amortizacao.html" 
         }
     ]
 }

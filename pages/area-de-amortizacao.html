@@ -28,12 +28,55 @@
         <h1>O que é a área de Amortização?</h1>
         <p>No entorno à RPPN Monte Sinai, há uma área de amortização, cedida em comodato ao Instituto Monte Sinai, onde as atividades humanas estão sujeitas a normas e restrições específicas, com o propósito de minimizar os impactos negativos sobre a Unidade de Conservação.
         <br>
-        Vista da área administrativa. A direita viveiro de mudas, no centro na parte de baixo auditório, centro esquerda oficina. Na parte superior (esquerda para direita): Centro Cultural, Laboratório de taxidermia e análise de água, CAFs, cozinha do CAFs e escritório e apoio ao visitante.
+        <br>
+        <img src="/assets/amortizacao/vista-geral.webp" alt="">
+        Vista da área administrativa. À direita viveiro de mudas, no centro na parte de baixo auditório, centro esquerda oficina. Na parte superior (esquerda para direita): Centro Cultural, Laboratório de taxidermia e análise de água, CAFs, cozinha do CAFs e escritório e apoio ao visitante.
         </p>
+        <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicadores -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <!-- Gerar os botões de indicador dinamicamente -->
+                <!-- Total de 17 imagens -->
+                <script>
+                    for (let i = 1; i < 17; i++) {
+                        document.write(`<button type="button" data-bs-target="#carouselExample" data-bs-slide-to="${i}" aria-label="Slide ${i + 1}"></button>`);
+                    }
+                </script>
+            </div>
+    
+            <!-- Slides -->
+            <div class="carousel-inner">
+                <!-- Slide 1: Inicial -->
+                <div class="carousel-item active">
+                    <img src="/assets/amortizacao/amortizacao2.avif" class="d-block w-100" alt="Educação Ambiental 1">
+                </div>
+                <!-- Outros slides -->
+                <script>
+                    for (let i = 3; i <= 18; i++) {
+                        document.write(`
+                            <div class="carousel-item">
+                                <img src="/assets/amortizacao/amortizacao${i}.avif" class="d-block w-100" alt="Educação Ambiental ${i}">
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+    
+            <!-- Controles -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
     </div>
 
     <footer id="footer"></footer>
-    <script src="../bases.js"></script>
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
