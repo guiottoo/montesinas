@@ -28,7 +28,7 @@
             "id": 5,
             "nome": "Nascentes", 
             "imagem": "/assets/slides_home/nascentes.png", 
-            "pagina": "/pages/nascentes.html" 
+            "pagina": "/pages/Pep/nascentes.html" 
         },
         { 
             "id": 6, 
@@ -46,7 +46,7 @@
             "id": 8,
             "nome": "Gestão do Instituto",
             "imagem": "/assets/pages/equipe.png",
-            "pagina": "/pages/gestão.html" 
+            "pagina": "/pages/Pep/gestão.html" 
         },
         { 
             "id": 9,
