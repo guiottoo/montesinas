@@ -16,7 +16,7 @@ fetch('/json/projetos.json')
 
             for (let j = 0; j < itemsPerSlide; j++) {
                 const index = i * itemsPerSlide + j;
-                let projeto = projetos[index] || { id: 0, nome: "0", imagem: "/assets/slides_home/noimg.png", pagina: "/pages/default.html" };
+                let projeto = projetos[index] || { id: 0, nome: "", imagem: "/assets/slides_home/noimg.png", pagina: "/pages/default.html" };
 
                 const colDiv = document.createElement('div');
                 colDiv.className = 'col-6 col-md-4 col-lg-2 p-2 slide-card';
