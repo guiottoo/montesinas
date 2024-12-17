@@ -38,9 +38,9 @@
         },
         { 
             "id": 7, 
-            "nome": "Área de Amortização", 
-            "imagem": "/assets/slides_home/amortizacao.png", 
-            "pagina": "/pages/Pep/amortizacao.html" 
+            "nome": "Ecoturismo", 
+            "imagem": "/assets/slides_home/ecoturismo.png", 
+            "pagina": "/pages/PeP/ecoturismo.html" 
         },
         { 
             "id": 8,
@@ -52,7 +52,13 @@
             "id": 9,
             "nome": "Nossa história",
             "imagem": "/assets/slides_home/casal.png",
-            "pagina": "/pages/Pep/história.html" 
+            "pagina": "/pages/história.html" 
+        },
+        { 
+            "id": 10, 
+            "nome": "Área de Amortização", 
+            "imagem": "/assets/slides_home/amortizacao.png", 
+            "pagina": "/pages/amortizacao.html" 
         }
     ]
 }
