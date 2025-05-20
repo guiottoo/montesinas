@@ -24,6 +24,7 @@ if (Navbar) {
                         <li><a href="conceitos-e-legislação.html">Conceitos e Legislação</a></li>
                         <li><a href="transparência.html">Transparência</a></li>
                         <li><a href="agenda.html">Agenda</a></li>
+                        <li><a href="contato.html">Contato</a></li>
                     </ul>
 
                     <div class="social-sidebar">
