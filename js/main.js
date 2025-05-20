@@ -44,3 +44,9 @@ fetch('/json/projetos.json')
         }
     })
     .catch(error => console.error('Erro ao carregar os dados:', error));
+
+// menu
+function toggleSidebar() {
+    const sidebar = document.getElementById("sidebar");
+    sidebar.classList.toggle("active");
+}
