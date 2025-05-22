@@ -3,6 +3,10 @@
         flex: 0 0 100%;
         max-width: 100%;
     }
+
+    .img-manejo {
+        max-width: 300px !important;
+    }
 }
 
 @media (max-width: 768px) {

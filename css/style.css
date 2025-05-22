@@ -237,9 +237,6 @@ background-color: rgb(0, 0, 0);
     background-color: #91BF4B;
 }
 
-.bg-verde {
-    background-color: rgba(83, 167, 53, 0.151);
-}
 
 .bg-marrom {
     background-color: #3C3C2D;
@@ -317,4 +314,18 @@ background-color: rgb(0, 0, 0);
 }
 .social-icons a:hover {
     color: #3c3c2d !important;
+}
+
+
+
+.img-manejo {
+    max-width: 450px;
+    height: 250px !important;
+    border-radius: 10px 0 50px 10px;
+    object-fit: cover;
+}
+
+.texto h3 {
+    text-transform: uppercase;
+    color: rgb(104, 176, 77);
 }
