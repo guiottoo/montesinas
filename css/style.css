@@ -38,7 +38,7 @@
 }
 .sections, .sections2, .sections3 {
     border: 1px solid rgb(104, 176, 77);
-    border-radius: 10px;
+    border-radius: 20px !important;
     transition: ease-in-out 0.5s;
     cursor: pointer;
 }
@@ -243,17 +243,6 @@ background-color: rgb(0, 0, 0);
     color: white;
 }
 
-.pergunta {
-    border-radius: 8px;
-    border-bottom: 3px solid #24350b;
-    border-left: 3px solid #24350b;
-    border-right: 3px solid #24350b;
-    margin-bottom: 35px;
-    color: #000000;
-    background-color: rgb(104, 176, 77);
-    cursor: pointer;
-}
-
 .sidebar {
   position: fixed;
   top: 0;
@@ -328,4 +317,13 @@ background-color: rgb(0, 0, 0);
 .texto h3 {
     text-transform: uppercase;
     color: rgb(104, 176, 77);
+}
+
+.onça {
+    background-image: url(../oca.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:50vh;
+    border-radius: 20px;
+    background-position: center;
 }
