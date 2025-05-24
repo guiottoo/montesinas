@@ -50,3 +50,23 @@ function toggleSidebar() {
     const sidebar = document.getElementById("sidebar");
     sidebar.classList.toggle("active");
 }
+
+//reveal
+
+window.revelar = ScrollReveal({reset:true});
+revelar.reveal('.efeito-txt-topo', {
+    duration: 2000,
+    distance: '90px'
+});
+
+revelar.reveal('.efeito-txt-card2', {
+    duration: 2000,
+    distance: '90px',
+    delay: 300
+});
+
+revelar.reveal('.efeito-txt-card3', {
+    duration: 2000,
+    distance: '90px',
+    delay: 500
+});
