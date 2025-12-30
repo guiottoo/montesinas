@@ -319,6 +319,10 @@ background-color: rgb(0, 0, 0);
     color: rgb(104, 176, 77);
 }
 
+.texto h1 {
+    color: rgb(104, 176, 77);
+}
+
 .onça {
     background-image: url(../assets/oca.png);
     background-size: cover;
@@ -335,4 +339,375 @@ background-color: rgb(0, 0, 0);
 
 .efeito-txt-card1 {
     visibility: hidden;
+}
+
+.youtube-wrapper {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.youtube-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.bloco-institucional {
+    padding: 80px 0;
+}
+
+/* Wrapper da imagem */
+.imagem-wrapper {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Imagem */
+.imagem-natureza {
+    width: 100%;              /* ocupa todo o wrapper */
+    max-width: 460px;         /* controla o tamanho real */
+    border-radius: 28px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+.card-verde {
+    background-color: #0f6f3a;
+    border-radius: 40px;
+    padding: 56px 64px;
+    color: #ffffff;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+    position: relative;
+}
+
+/* Desktop: empurra o texto para a direita */
+@media (min-width: 992px) {
+    .card-verde {
+        padding-left: 180px; /* AQUI está o "desvio" */
+    }
+}
+
+
+/* Títulos */
+.card-verde h4 {
+    color: #b6e04a;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* Textos */
+.card-verde p {
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+/* Sobreposição no desktop */
+@media (min-width: 992px) {
+    .imagem-wrapper {
+        margin-right: -120px;
+        z-index: 2;
+        position: relative;
+    }
+}
+
+/* áreas de atuação */
+.acting-fronts-section {
+    padding: 80px 0;
+    /* Replace with your actual image path */
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('/assets/index/sapo_atuacao.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+/* 2. Style for the title above the card */
+.section-title {
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+/* 3. The Teal Card (kept the same) */
+.custom-card {
+    background-color: #e2e2e2;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); /* Added depth */
+}
+
+.nav-pills .nav-link {
+    color: #4a7c76;
+    text-transform: uppercase;
+    font-weight: 920;
+    font-size: 0.9rem;
+    text-align: left;
+    padding: 12px 20px;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    opacity: 0.7;
+}
+
+.nav-pills .nav-link.active {
+    background-color: transparent;
+    color: #1b3d39;
+    opacity: 1;
+}
+
+.nav-pills .nav-link i {
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+.vertical-divider {
+    border-left: 2px solid #1b3d39;
+    height: 50px;
+    margin-right: 20px;
+}
+
+.content-title {
+    color: #1b3d39;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.2;
+}
+
+.content-text {
+    color: #3b645f;
+    font-size: 0.95rem;
+    margin-top: 20px;
+}
+
+.saiba-mais {
+    display: inline-block;
+    margin-top: 40px;
+    color: #1b3d39;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.saiba-mais::after {
+    content: '→';
+    margin-left: 8px;
+    transition: margin 0.3s;
+}
+
+.saiba-mais:hover::after {
+    margin-left: 15px;
+}
+
+:root {
+    --brand-green: #00843d;
+    --text-gray: #666;
+}
+
+/* Section Headers */
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+    color: var(--text-gray);
+}
+
+.section-header h2 span {
+    color: var(--brand-green);
+}
+
+.section-description {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    margin-bottom: 30px;
+}
+
+/* Profile Styles */
+.profile-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img-wrapper {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    position: relative;
+    /* Creating the specific green rounded border shape */
+    border: 2px solid var(--brand-green);
+    border-radius: 40% 40% 50% 50%; 
+    overflow: hidden;
+    padding: 5px;
+}
+
+.profile-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 35% 35% 45% 45%;
+}
+
+.profile-name {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--brand-green);
+    margin-bottom: 2px;
+}
+
+.profile-role {
+    font-size: 0.85rem;
+    color: var(--brand-green);
+}
+
+/* Divider for lower sections */
+.vertical-divider {
+    border-right: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+    .vertical-divider {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        margin-bottom: 30px;
+        padding-bottom: 30px;
+    }
+}
+
+/* timeline */
+
+:root {
+    --forest-green: #147a3d;
+    --lime-accent: #d4e157;
+}
+
+.history-section {
+    background-color: var(--forest-green);
+    color: white;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+    /* Top and bottom wave effect */
+    clip-path: polygon(0 5%, 100% 0%, 100% 95%, 0% 100%);
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.history-title {
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* The Animated Curve Background */
+.timeline-svg {
+    position: absolute;
+    top: 25%;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.timeline-grid {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.timeline-item {
+    flex: 1;
+    padding: 0 15px;
+    position: relative;
+}
+
+.year-label {
+    font-size: 2.5rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* The yellow/white dot decoration next to years */
+.year-dot {
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.year-icon {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--lime-accent);
+    border-radius: 50%;
+    position: relative;
+}
+
+.year-icon::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    background: var(--lime-accent);
+    border-radius: 0 10px 10px 0;
+}
+
+.history-desc {
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+.plus-sign {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: rgba(255,255,255,0.5);
+}
+
+/* Navigation Arrows */
+.nav-arrows {
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 30px;
+    padding: 5px 20px;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-arrows span {
+    cursor: pointer;
+    font-size: 1.2rem;
 }

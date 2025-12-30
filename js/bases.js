@@ -49,7 +49,7 @@ if (Footer) {
                 <div class="col-md-4">
                     <h5>Instituto Monte Sinai</h5>
                     <ul>
-                        <li>Rodovia do Café - BR 376 - Km 301.5</li>
+                        <li>Descrição de acesso: BR 376, KM 301 + 300 metros, sentido Mauá da Serra para Ortigueira</li>
                         <li>Serra do Cadeado - Mauá da Serra - PR</li>
                         <li>CEP 86.828-000</li>
                         <li>Coordenadas: UTM 22K 484673.47mE 7352852.64mS</li>
@@ -58,7 +58,7 @@ if (Footer) {
                 
                 <div class="col-md-4">
                     <h5>Contato</h5>
-                    <p><b>Telefone:</b> (41) 1234-5678</p>
+                    <p><b>Telefone:</b> (44) 99960-8700</p>
                     <p><a href="mailto:contato@institutomontesinai.org.br"><b>Email:</b> contato@institutomontesinai.org.br</a></p>
                 </div>
 
