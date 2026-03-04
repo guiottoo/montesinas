@@ -3,16 +3,24 @@
 @import url(footer.css);
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
+html {
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+}
 
 body {
     overflow-x: hidden;
     font-family: "Montserrat", sans-serif;
     font-optical-sizing: auto;
+    min-width: 0;
 }
 
 ul li {

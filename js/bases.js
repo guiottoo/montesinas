@@ -18,9 +18,9 @@ if (Navbar) {
                     <ul class="list-unstyled p-4 sidebar-content">
                         <li><img src="../assets/logo.png" alt="logo-institutomontesinai" width="60px"></li>
                         <li><h4><strong>RPPN / Instituto</strong></h4></li>
+                        <li><a href="pesquisas-e-projetos.html#projetos">Projetos</a></li>
+                        <li><a href="pesquisas-e-projetos.html#pesquisas">Pesquisa científica</a></li>
                         <li><a href="documentos.html">Documentos</a></li>
-                        <li><a href="instituto.html">Instituto</a></li>
-                        <li><a href="noticias.html">Notícias</a></li>
                         <li><a href="conceitos-e-legislação.html">Conceitos e Legislação</a></li>
                         <li><a href="transparência.html">Transparência</a></li>
                         <li><a href="agenda.html">Agenda</a></li>

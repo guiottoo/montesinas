@@ -11,9 +11,15 @@
 
 @media (max-width: 768px) {
     .sections, .sections2 {
-        max-width: 100%; 
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
         margin-left: 0;
         margin-right: 0;
+    }
+
+    .flex-container {
+        flex-direction: column;
     }
 
     .area-de-amortizacao-video {
@@ -21,6 +27,31 @@
     }
 
     .card-fixed-height {
-        height: 300px !important;
+        height: auto !important;
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container-custom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pep {
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+
+    .item-pep {
+        width: 100% !important;
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        float: none;
+    }
+
+    .lista-pep {
+        flex-direction: column;
     }
 }

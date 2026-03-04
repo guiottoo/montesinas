@@ -48,8 +48,41 @@ fetch('/json/projetos.json')
 // menu
 function toggleSidebar() {
     const sidebar = document.getElementById("sidebar");
-    sidebar.classList.toggle("active");
+    const overlay = document.getElementById("sidebar-overlay");
+    const isOpen = sidebar.classList.toggle("active");
+    if (overlay) {
+        overlay.classList.toggle("active", isOpen);
+        overlay.setAttribute("aria-hidden", !isOpen);
+    }
+    document.body.classList.toggle("sidebar-open", isOpen);
 }
+
+function closeSidebar() {
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("sidebar-overlay");
+    sidebar.classList.remove("active");
+    if (overlay) {
+        overlay.classList.remove("active");
+        overlay.setAttribute("aria-hidden", "true");
+    }
+    document.body.classList.remove("sidebar-open");
+}
+
+// Fechar menu ao clicar em um link (navegação ou âncora)
+document.addEventListener("DOMContentLoaded", function () {
+    const sidebar = document.getElementById("sidebar");
+    if (sidebar) {
+        sidebar.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                closeSidebar();
+            });
+        });
+    }
+    var overlay = document.getElementById("sidebar-overlay");
+    if (overlay) {
+        overlay.addEventListener("click", closeSidebar);
+    }
+});
 
 //reveal
 

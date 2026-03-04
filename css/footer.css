@@ -1,12 +1,20 @@
 .footer {
-    background-color: #090a0a; /* Cor de fundo do footer */
-    color: #fff; /* Cor do texto */
-    padding: 1rem 0; /* Espaçamento interno */
-    margin-top: 3rem; /* Espaçamento superior opcional */
+    background-color: #090a0a;
+    color: #fff;
+    padding: 1rem 0;
+    margin-top: 3rem;
 }
-.footer .container {
-    max-width: 100%; /* Garante que o container use a largura total disponível */
-    padding: 0 1rem; /* Adiciona margem horizontal correspondente a mx-5 */
+.footer .container,
+.footer .container-fluid {
+    max-width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+@media (max-width: 576px) {
+    .footer .container-fluid { padding-left: 1rem; padding-right: 1rem; }
+    .footer .row { margin-left: -0.5rem; margin-right: -0.5rem; }
+    .footer [class^="col-"] { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .footer .col-6 { flex: 0 0 100%; max-width: 100%; }
 }
 .footer h5 {
     margin-bottom: 1rem;

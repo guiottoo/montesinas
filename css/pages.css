@@ -1,0 +1,346 @@
+/* ============================================================
+   PAGES.CSS — Estilos compartilhados para páginas internas
+   Instituto Monte Sinai
+============================================================ */
+
+/* ─── Tokens ─────────────────────────────────────────────── */
+:root {
+    --green:      rgb(104, 176, 77);
+    --green-dark: #5a9e3a;
+    --dark:       #2a2a1a;
+    --olive:      #3C3C2D;
+    --lime:       #d4e157;
+    --gray:       #555;
+}
+
+/* ─── Padrão reutilizável ────────────────────────────────── */
+.h-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 6px;
+    display: block;
+}
+.h-label--white  { color: var(--lime); }
+.h-label--muted  { color: rgba(255,255,255,0.6); }
+
+.h-title {
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--dark);
+    margin-bottom: 6px;
+    line-height: 1.15;
+}
+.h-title--white { color: #fff; }
+
+.h-divider {
+    width: 52px;
+    height: 4px;
+    background: var(--green);
+    border-radius: 2px;
+    margin-bottom: 32px;
+}
+.h-divider--lime { background: var(--lime); }
+.h-divider--sm   { margin-bottom: 16px; }
+
+.h-btn {
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    text-decoration: none;
+    transition: transform 0.22s ease, background-color 0.22s ease;
+    cursor: pointer;
+    border: none;
+}
+.h-btn--green  { background: var(--green); color: #fff; }
+.h-btn--green:hover { background: var(--green-dark); color: #fff; transform: translateY(-2px); }
+.h-btn--outline { border: 2px solid var(--dark); color: var(--dark); background: transparent; }
+.h-btn--outline:hover { background: var(--dark); color: #fff; transform: translateY(-2px); }
+
+/* ─── Hero de página interna ─────────────────────────────── */
+.page-hero {
+    background:
+        linear-gradient(to right, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.38) 100%),
+        url('../assets/rppn6.JPG');
+    background-size: cover;
+    background-position: center;
+    padding: 88px 0 64px;
+    color: #fff;
+}
+
+@media (max-width: 767px) { .page-hero { padding: 64px 0 48px; } }
+@media (max-width: 575px) { .page-hero { padding: 52px 0 40px; } }
+
+/* ─── Conteúdo de página ─────────────────────────────────── */
+.page-content { padding: 64px 0; }
+@media (max-width: 575px) { .page-content { padding: 44px 0; } }
+
+.page-content p,
+.page-text p {
+    color: var(--gray);
+    line-height: 1.88;
+    font-size: 0.96rem;
+    max-width: 860px;
+    margin-bottom: 20px;
+}
+.page-text ul { padding-left: 20px; }
+.page-text ul li {
+    list-style: disc;
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+/* ─── Lista de documentos ─────────────────────────────────── */
+.doc-item {
+    padding: 16px 0;
+    border-bottom: 1px solid #ebebeb;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+.doc-item:first-child { border-top: 1px solid #ebebeb; }
+.doc-item__icon {
+    color: var(--green);
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-size: 1rem;
+}
+.doc-item__body { display: flex; flex-direction: column; gap: 4px; }
+.doc-item a {
+    color: var(--dark) !important;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.93rem;
+    transition: color 0.2s;
+}
+.doc-item a:hover { color: var(--green) !important; text-decoration: underline; }
+.doc-item__desc { color: var(--gray); font-size: 0.85rem; }
+
+/* ─── Cards gerais ────────────────────────────────────────── */
+.pg-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    background: #fff;
+    height: 100%;
+}
+.pg-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.13);
+}
+.pg-card__img { width: 100%; height: 180px; object-fit: cover; }
+.pg-card__body { padding: 20px; }
+.pg-card__title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--dark);
+    margin-bottom: 6px;
+}
+.pg-card__date { font-size: 0.82rem; color: var(--gray); margin-bottom: 14px; }
+
+/* ─── Evento card (Agenda) ────────────────────────────────── */
+.event-card {
+    background: #f8fbf5;
+    border-left: 4px solid var(--green);
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.event-card__img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.event-card__title { font-weight: 700; color: var(--dark); font-size: 0.95rem; margin-bottom: 4px; }
+.event-card__date  { font-size: 0.82rem; color: var(--gray); margin-bottom: 12px; }
+@media (max-width: 480px) {
+    .event-card { flex-direction: column; align-items: flex-start; }
+    .event-card__img { width: 72px; height: 72px; }
+}
+
+/* ─── Cards de Conceitos/Legislação ──────────────────────── */
+.concept-card {
+    border: 1px solid #e4eedd;
+    border-radius: 16px;
+    padding: 28px;
+    background: #fafcf8;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    height: 100%;
+}
+.concept-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.concept-card h5 {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+.concept-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.75; max-width: none; margin-bottom: 0; }
+.concept-card .pg-link {
+    color: var(--green);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 14px;
+    transition: color 0.2s;
+}
+.concept-card .pg-link:hover { color: var(--green-dark); text-decoration: underline; }
+
+/* ─── Transparência ───────────────────────────────────────── */
+.transp-year-btn {
+    background: var(--olive) !important;
+    color: #fff !important;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 3px;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 18px 28px;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+.transp-year-btn:hover { background: #4a4a38 !important; }
+.transp-year-btn.open   { background: var(--green-dark) !important; }
+
+/* ─── Contato ─────────────────────────────────────────────── */
+.contact-hero {
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('../assets/rppn6.JPG');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.contact-form-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 44px;
+    box-shadow: 0 20px 56px rgba(0,0,0,0.22);
+    max-width: 520px;
+    width: 100%;
+}
+.contact-form-card .form-control {
+    border-radius: 8px;
+    border-color: #dde8d8;
+    padding: 12px 16px;
+    font-size: 0.92rem;
+}
+.contact-form-card .form-control:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(104,176,77,0.15);
+}
+@media (max-width: 575px) {
+    .contact-form-card { padding: 28px 20px; border-radius: 14px; }
+}
+
+/* ─── Gestão ──────────────────────────────────────────────── */
+.gestao-section-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin: 28px 0 10px;
+    display: block;
+}
+.gestao-list-item {
+    padding: 13px 20px;
+    border-left: 3px solid var(--green);
+    background: #f5f9f2;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 8px;
+    font-size: 0.92rem;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+/* ─── PeP sub-pages (iframe) ─────────────────────────────── */
+.pep-page {
+    font-family: "Montserrat", sans-serif;
+    padding: 28px 24px;
+    max-width: 900px;
+    margin: 0 auto;
+    color: #333;
+}
+.pep-page p {
+    color: #555;
+    line-height: 1.85;
+    font-size: 0.94rem;
+    margin-bottom: 18px;
+}
+.pep-page h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #2a2a1a;
+    margin-top: 28px;
+    margin-bottom: 8px;
+}
+.pep-carousel {
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 20px 0;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+.pep-carousel .carousel-inner img {
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+.pep-stat {
+    background: #f0f7e8;
+    border-left: 4px solid rgb(104, 176, 77);
+    border-radius: 0 10px 10px 0;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+}
+.pep-stat strong { color: rgb(104, 176, 77); font-size: 1.1rem; }
+
+/* ─── Sidebar backdrop ────────────────────────────────────── */
+.sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1045;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+.sidebar-backdrop.show {
+    opacity: 1;
+    pointer-events: all;
+}

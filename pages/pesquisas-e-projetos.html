@@ -1,41 +1,511 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="../css/global.css">
-    <link rel="icon" type="image/png" sizes="16x16"  href="../assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicons/favicon-16x16.png">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="theme-color" content="#ffffff">
     <title>Instituto Monte Sinai - Pesquisas e Projetos</title>
+    <style>
+        /* ── Hero ── */
+        .pep-hero {
+            height: 45vh;
+            min-height: 260px;
+            display: flex;
+            align-items: flex-end;
+            background-image:
+                linear-gradient(to bottom, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.65) 100%),
+                url('../assets/rppn6.JPG');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .pep-hero-content {
+            padding: 0 6% 48px;
+        }
+
+        .pep-hero-eyebrow {
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgb(104, 176, 77);
+            margin-bottom: 8px;
+        }
+
+        .pep-hero h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+
+        .pep-hero p {
+            font-size: 1rem;
+            opacity: 0.85;
+            max-width: 560px;
+            line-height: 1.6;
+        }
+
+        /* ── Section ── */
+        .pep-section {
+            padding: 72px 0;
+        }
+
+        .pep-section-alt {
+            background-color: #f5f7f2;
+        }
+
+        .pep-section-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgb(104, 176, 77);
+            margin-bottom: 6px;
+        }
+
+        .pep-section-title {
+            font-size: clamp(1.6rem, 3vw, 2.2rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            color: #2a2a1a;
+            margin-bottom: 6px;
+        }
+
+        .pep-divider {
+            width: 52px;
+            height: 4px;
+            background-color: rgb(104, 176, 77);
+            border-radius: 2px;
+            margin-bottom: 48px;
+        }
+
+        /* ── Project Cards ── */
+        .pep-card {
+            background: #ffffff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+            cursor: pointer;
+            transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+            height: 100%;
+            border: 2px solid transparent;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pep-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.13);
+        }
+
+        .pep-card-img-wrap {
+            position: relative;
+            overflow: hidden;
+            height: 190px;
+        }
+
+        .pep-card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .pep-card:hover .pep-card-img-wrap img {
+            transform: scale(1.07);
+        }
+
+        .pep-card-img-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 50%, rgba(0,0,0,0.45));
+        }
+
+        .pep-card-body {
+            padding: 22px 20px 18px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pep-card-icon {
+            width: 44px;
+            height: 44px;
+            background-color: #eaf5df;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            color: rgb(104, 176, 77);
+            margin-bottom: 14px;
+            transition: background-color 0.28s ease, color 0.28s ease;
+        }
+
+        .pep-card:hover .pep-card-icon {
+            background-color: rgb(104, 176, 77);
+            color: #fff;
+        }
+
+        .pep-card-title {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #2a2a1a;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .pep-card-desc {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.65;
+            flex: 1;
+            margin-bottom: 18px;
+        }
+
+        .pep-card-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: rgb(104, 176, 77);
+            font-weight: 700;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+        }
+
+        .pep-card-cta i {
+            transition: transform 0.25s ease;
+        }
+
+        .pep-card:hover .pep-card-cta i {
+            transform: translateX(4px);
+        }
+
+        /* ── PDF Modal ── */
+        .modal-pdf .modal-dialog {
+            max-width: min(80vw, 960px);
+        }
+
+        .modal-pdf .modal-header {
+            background-color: #2a2a1a;
+            color: white;
+            border-bottom: none;
+        }
+
+        .modal-pdf .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-pdf .modal-body {
+            padding: 0;
+        }
+
+        .pdf-iframe {
+            display: block;
+            width: 100%;
+            height: 75vh;
+            border: none;
+        }
+
+        /* ── Research list ── */
+        .pesquisas-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 40px;
+        }
+
+        @media (max-width: 600px) {
+            .pesquisas-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .pesquisa-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #2a2a1a;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease, color 0.2s ease;
+            border-bottom: 1px solid #e4ecdc;
+        }
+
+        .pesquisa-item:hover {
+            background-color: #eaf5df;
+            color: #2a6b1a;
+        }
+
+        .pesquisa-item i {
+            color: rgb(104, 176, 77);
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+    </style>
 </head>
 <body>
     <nav id="nav"></nav>
-    <div class="pep">
-        <h1 class="text-content">Projetos</h1>
-        <div class="lista-pep" id="projetos-container">
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep">
-                <div class="circulo">.</div> <button class="card-btn">TRILHAS</button> <dialog id="popupPDF"> <iframe id="embedPDF" src="/assets/PeP/PROJETOS-TRILHAS2.pdf" frameborder="0"></iframe> </dialog>
-            </div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep">
-                <div class="circulo">.</div> <button class="card-btn">ARBORIZAÇÃO</button> <dialog id="popupPDF"> <iframe id="embedPDF" src="/assets/PeP/PROJETOS-ARBORIZAÇÃO URBANA.pdf" frameborder="0"></iframe> </dialog>
-            </div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-        </div>
-        <h1 class="text-content">Pesquisas</h1>
-        <div class="lista-pep" id="projetos-container">
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
-            <div class="col-6 col-md-4 col-lg-2 p-2 item-pep"> <h1>.</h1></div>
+
+    <!-- ──────────── HERO ──────────── -->
+    <div class="pep-hero">
+        <div class="pep-hero-content">
+            <p class="pep-hero-eyebrow">Instituto Monte Sinai</p>
+            <h1>Pesquisas &amp; Projetos</h1>
+            <p>Conheça as iniciativas de conservação, pesquisa científica e educação ambiental desenvolvidas na RPPN Monte Sinai.</p>
         </div>
     </div>
+
+    <!-- ──────────── PROJETOS ──────────── -->
+    <section class="pep-section">
+        <div class="container-lg px-4 px-xl-5">
+            <p class="pep-section-label">O que fazemos</p>
+            <h2 id="projetos" class="pep-section-title">Projetos</h2>
+            <div class="pep-divider"></div>
+
+            <div class="row g-4">
+
+                <!-- Trilhas -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalTrilhas">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/trilhas.png" alt="Trilhas Ecológicas">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-person-hiking"></i></div>
+                            <h5 class="pep-card-title">Trilhas</h5>
+                            <p class="pep-card-desc">Trilhas ecológicas para visitação guiada e educação ambiental na RPPN Monte Sinai.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arborização Urbana -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalArborizacao">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/arborização-urbana.png" alt="Arborização Urbana">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-tree"></i></div>
+                            <h5 class="pep-card-title">Arborização Urbana</h5>
+                            <p class="pep-card-desc">Projeto de arborização urbana para melhoria ambiental e qualidade de vida nas cidades da região.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educação Ambiental -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalEducacao">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/educação-ambiental.png" alt="Educação Ambiental">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-book-open"></i></div>
+                            <h5 class="pep-card-title">Educação Ambiental</h5>
+                            <p class="pep-card-desc">Atividades e programas de educação ambiental voltados à conscientização da comunidade local.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mastofauna -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalMastofauna">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/mastofauna.png" alt="Mastofauna">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-paw"></i></div>
+                            <h5 class="pep-card-title">Mastofauna</h5>
+                            <p class="pep-card-desc">Pesquisa e monitoramento dos mamíferos presentes na RPPN Monte Sinai e área de amortecimento.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restauração das Nascentes -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalNascentes">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/nascentes.png" alt="Restauração das Nascentes">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-water"></i></div>
+                            <h5 class="pep-card-title">Restauração das Nascentes</h5>
+                            <p class="pep-card-desc">Recuperação e proteção das nascentes e recursos hídricos da região da Serra do Cadeado.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Taxidermia -->
+                <div class="col-12 col-sm-6 col-xl-4">
+                    <div class="pep-card" data-bs-toggle="modal" data-bs-target="#modalTaxidermia">
+                        <div class="pep-card-img-wrap">
+                            <img src="../assets/slides_home/taxidermia.png" alt="Taxidermia">
+                            <div class="pep-card-img-overlay"></div>
+                        </div>
+                        <div class="pep-card-body">
+                            <div class="pep-card-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+                            <h5 class="pep-card-title">Taxidermia</h5>
+                            <p class="pep-card-desc">Projeto de taxidermia científica para fins educativos e de preservação do acervo biológico local.</p>
+                            <span class="pep-card-cta">Ver projeto <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /row -->
+        </div>
+    </section>
+
+    <!-- ──────────── PESQUISAS ──────────── -->
+    <section class="pep-section pep-section-alt">
+        <div class="container-lg px-4 px-xl-5">
+            <p class="pep-section-label">Ciência e conhecimento</p>
+            <h2 id="pesquisas" class="pep-section-title">Pesquisas</h2>
+            <div class="pep-divider"></div>
+
+            <div class="pesquisas-grid">
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-abelhas.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Abelhas Sem Ferrão</a>
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-infeccao.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Análise de Infecções</a>
+
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-botanica.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Botânica</a>
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-cafs.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>CAFS</a>
+
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-mastofauna.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Mastofauna</a>
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-especies.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Identificação das Espécies</a>
+
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-paleontologia.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Paleontologia</a>
+                <a class="pesquisa-item" href="../assets/pesquisas e projetos/pesquisa-carbono.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i>Sequestro de Carbono</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ──────────── MODAIS PDF ──────────── -->
+
+    <!-- Trilhas -->
+    <div class="modal fade modal-pdf" id="modalTrilhas" tabindex="-1" aria-labelledby="modalTrilhasLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTrilhasLabel">
+                        <i class="fa-solid fa-person-hiking me-2"></i>Projeto: Trilhas
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/PROJETOS-TRILHAS2.pdf" title="Projeto Trilhas"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Arborização Urbana -->
+    <div class="modal fade modal-pdf" id="modalArborizacao" tabindex="-1" aria-labelledby="modalArborizacaoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalArborizacaoLabel">
+                        <i class="fa-solid fa-tree me-2"></i>Projeto: Arborização Urbana
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/PROJETOS-ARBORIZAÇÃO URBANA.pdf" title="Projeto Arborização Urbana"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Educação Ambiental -->
+    <div class="modal fade modal-pdf" id="modalEducacao" tabindex="-1" aria-labelledby="modalEducacaoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalEducacaoLabel">
+                        <i class="fa-solid fa-book-open me-2"></i>Projeto: Educação Ambiental
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/PROJETOS-EDUCAÇÃO AMBIENTAL.pdf" title="Projeto Educação Ambiental"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mastofauna -->
+    <div class="modal fade modal-pdf" id="modalMastofauna" tabindex="-1" aria-labelledby="modalMastofaunaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalMastofaunaLabel">
+                        <i class="fa-solid fa-paw me-2"></i>Projeto: Mastofauna
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/PROJETOS-MASTOAUNA.pdf" title="Projeto Mastofauna"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Restauração das Nascentes -->
+    <div class="modal fade modal-pdf" id="modalNascentes" tabindex="-1" aria-labelledby="modalNascentesLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalNascentesLabel">
+                        <i class="fa-solid fa-water me-2"></i>Projeto: Restauração das Nascentes
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/RESTAURAÇÃO DAS NASCENTES.pdf" title="Restauração das Nascentes"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Taxidermia -->
+    <div class="modal fade modal-pdf" id="modalTaxidermia" tabindex="-1" aria-labelledby="modalTaxidermiaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTaxidermiaLabel">
+                        <i class="fa-solid fa-feather-pointed me-2"></i>Projeto: Taxidermia
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe class="pdf-iframe" src="../assets/pesquisas e projetos/taxidermia.pdf" title="Projeto Taxidermia"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <footer id="footer"></footer>
-    <script src="/js/pesquisas-e-projetos.js"></script>
+
     <script src="../js/bases.js"></script>
     <script src="../js/main.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
